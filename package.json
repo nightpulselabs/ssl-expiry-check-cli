@@ -1,0 +1,14 @@
+{
+  "name": "ssl-expiry-check-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to check SSL/TLS certificate expiry dates. Free teaser by Nightpulse Labs.",
+  "main": "ssl-expiry-check.js",
+  "bin": {
+    "ssl-expiry-check": "./ssl-expiry-check.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "Nightpulse Labs <nightpulselabs@proton.me>"
+}
