@@ -44,4 +44,4 @@ node ssl-expiry-check.js example.com github.com:443 --warn-days 14 --json
 
 ## License
 
-MIT License — Nightpulse Labs (`nightpulselabs@proton.me`).
+MIT License — Nightpulse Labs (`info@nightpulselabs.com`).
